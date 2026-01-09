@@ -7,6 +7,10 @@
 
 alias ls='ls --color=auto'
 alias grep='grep --color=auto'
+alias pci='sudo pacman -S'
+alias pcr='sudo pacman -Rs'
+alias pcu='sudo pacman -Syu'
+alias pcs='sudo pacman -Ss'
 PS1='[\u@\h \W]\$ '
 export EDITOR=emacs
 export PATH=$PATH:/home/$USER/.config/emacs/bin
