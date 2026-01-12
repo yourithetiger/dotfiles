@@ -1,0 +1,6 @@
+[Unit]
+Description=Fetch weather data for eww
+
+[Service]
+Type=oneshot
+ExecStart=%h/.config/eww/scripts/weather.sh --getdata
