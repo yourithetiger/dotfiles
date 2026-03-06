@@ -20,6 +20,7 @@
 
 "modules-right": [
 "tray",
+"bluetooth",
 "network",
 "battery",
 "pulseaudio"
@@ -48,11 +49,25 @@
 "format": "{:%H:%M - %a | %d %b %Y}",
 "tooltip": false
 },
-
+"bluetooth": {
+        // "controller": "controller1", // specify the alias of the controller if there are more than 1 on the system
+        // "format": "󰂯 {status}",
+        // format-* handles every state, so default format is not necessary.
+        "format-on": "󰂲",
+        "format-off": "",
+        "format-disabled": "", // an empty format will hide the module
+        "on-click": "kitty bluetoothctl",
+        "format-connected": "󰂱 {num_connections}",
+        // "tooltip-format": "{controller_alias}\t{controller_address}",
+        // "tooltip-format-connected": "{controller_alias}\t{controller_address}\n\n{device_enumerate}",
+        "tooltip-format-connected": "{device_enumerate}",
+        "tooltip-format-enumerate-connected": "{device_alias}\t{device_address}"
+    },
 "network": {
 "format-wifi" : "󰤢 {bandwidthDownBits}",
 "format-ethernet": "󰤢 {bandwidthDownBits}",
 "format-disconnected" : "󰤠 No Network",
+"on-click": "kitty iwctl",
 "interval": 5,
 "tooltip": false
 },
@@ -61,7 +76,7 @@
 "scroll-step": 5,
 "max-volume": 150,
 "format": "{icon} {volume}%",
-"format-bluetooth": "{icon} {volume}%",
+"format-bluetooth": "󰂯 {volume}%",
 "format-icons": ["", "", " "],
 "nospacing": 1,
 "format-muted": " ",

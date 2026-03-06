@@ -11,10 +11,11 @@ cache_weather_hex=${cache_dir}/weather-hex
 cache_weather_icon=${cache_dir}/weather-icon
 
 ## WEATHER API DATA & KEYS! --------- INPUT YOUR DETAILS FROM openweathermap.org !!!
-KEY="{{ .secret.my_token }}"
+KEY="b00aad0995b60a03b5f2e834fb777e1f"
 ID="3020024" # Steps: 1. Go to openweathermap.org | 2. Search your City | 3. The City ID is in the URL.
 UNIT="metric"	# Available options : 'metric' or 'imperial'
 ## --------------------------------------------------------------------------------
+
 ## Make cache dir
 if [[ ! -d "$cache_dir" ]]; then
 	mkdir -p ${cache_dir}

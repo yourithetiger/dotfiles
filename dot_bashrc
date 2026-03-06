@@ -11,9 +11,18 @@ alias pci='sudo pacman -S'
 alias pcr='sudo pacman -Rs'
 alias pcu='sudo pacman -Syu'
 alias pcs='sudo pacman -Ss'
+
+alias epiC="gcc -std=c99 -pedantic -Wall -Wextra -Werror -Wvla"
+alias ga="git add"
+alias gc="git commit -m"
+alias gta="git tag -ma"
+alias gpo="git push origin"
+alias gpt="git push --follow-tags"
+
+
 PS1='[\u@\h \W]\$ '
 export EDITOR=emacs
-export PATH=$PATH:/home/$USER/.config/emacs/bin
+export PATH=$PATH:/home/$USER/.config/emacs/bin:/home/youri/.local/share/JetBrains/Toolbox/scripts
 . "$HOME/.cargo/env"
 
 ##-----------------------------------------------------
@@ -45,3 +54,11 @@ fi
 if [ -f /home/Youri621/.config/synth-shell/better-history.sh ] && [ -n "$( echo $- | grep i )" ]; then
 	source /home/Youri621/.config/synth-shell/better-history.sh
 fi
+export PGDATA="$HOME/postgres_data"
+export PGHOST="localhost"
+export PGPORT="5432"
+export DB_PASSWORD="1234"
+
+export NVM_DIR="$HOME/.nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
+[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
